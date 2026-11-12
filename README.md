@@ -29,8 +29,8 @@ Find the `PATCH NOTES` comment or `id="patch-notes"` in `index.html`. The entire
 release is in that one section and renders without JavaScript:
 
 1. Change the text inside `.patch-notes__version` (currently `v1.4.2`).
-2. Replace the `patchReleaseTitle` heading and `.patch-notes__summary` paragraph
-   for the next release. The current grouped notes describe v1.4.2.
+2. Update category labels in `.release-ledger__group` for the next release.
+   The current grouped notes describe v1.4.2.
 3. Add one `<li>` per change inside `.patch-notes__list`. For example:
 
 ```html
@@ -55,7 +55,7 @@ navbars links to this full-width scenic section.
 
 Edit the seven chapter sections in `guide.html`. Keep each section’s `id` in sync
 with the matching link in `.guide-contents`. The homepage combines the guide introduction and FAQ in one getting-started
-section, with a plain guide heading and a single “Read the guide” button. Guide in the navbar
+section, with a plain guide heading and a single “Open the guide” button. Guide in the navbar
 also opens this page. Chapter navigation lives on the guide page itself.
 
 ## Links and motion
@@ -115,8 +115,21 @@ individual screenshots, give each modifier its own background image and use
 - Pause/resume hero motion and verify it pauses when scrolled out of view.
 - Verify the GitHub destination, pixel glyphs, and both working lava.top donation links.
 - Check reduced motion, keyboard focus, and content with JavaScript disabled.
-- Open Guide from the navbar and homepage “Read the guide” button. Follow chapter links and return
+- Open Guide from the navbar and homepage “Open the guide” button. Follow chapter links and return
   to the homepage and patch notes. Verify `v1.4.2` and the published release notes.
 
 The redesign was checked in Chromium at 320, 375, 640, 768, 820, 1024, 1440, and
 1920 pixels wide, including the interactions and fallback states above.
+
+## Homepage layouts
+
+The lower homepage has three deliberately different surfaces:
+
+- `.release-ledger`: a ruled release record over the patch background. Keep the
+  version in `.patch-notes__version` and notes in the grouped lists.
+- `.field-manual`: a parchment handbook with a book cover, guide button, and
+  numbered FAQ index. Existing FAQ behavior and `#faq`/`#guide` links still apply.
+- `.launch-shelf`: a compact pack-launch area with download and donation links.
+
+Their styles are grouped at the end of `style.css`. The standalone `guide.html`
+continues to use its existing reading layout.

@@ -223,50 +223,46 @@
          Change --patch-background to a new local image for each release.
          The current version is v1.4.2. Update the grouped lists below for each release. -->
     <section class="patch-notes" id="patch-notes" aria-labelledby="patchTitle" style="--patch-background: url('assets/ruined-valley.png')">
-      <div class="patch-notes__inner container">
-        <div class="section-head reveal">
-          <h2 id="patchTitle">Patch Notes</h2>
-          <p class="patch-notes__intro">See what’s changed in the latest release, from mod updates to configuration improvements.</p>
-          <div class="patch-notes__meta">
-            <span class="patch-notes__version">v1.4.2</span>
-            <span class="eyebrow">RPG Plus · Fabric</span>
+      <div class="release-ledger container reveal">
+        <header class="release-ledger__header">
+          <div><p class="release-ledger__eyebrow">RPG Plus / Release record</p><h2 id="patchTitle">Patch Notes</h2></div>
+          <div class="release-ledger__edition"><span class="patch-notes__version">v1.4.2</span><span>Minecraft 1.20.1 · Fabric</span></div>
+        </header>
+        <article class="release-ledger__entries" aria-labelledby="patchReleaseTitle">
+          <h3 id="patchReleaseTitle" class="visually-hidden">Release changes</h3>
+          <div class="release-ledger__group">
+            <h4><span aria-hidden="true">−</span> Mods Removed</h4>
+            <ul class="patch-notes__list"><li>Nyf’s Spiders — removed for being incompatible with the latest Fabric version.</li></ul>
           </div>
-          <p class="patch-notes__intro">Back up your world before updating, and check the changes before continuing your save.</p>
-        </div>
-        <article class="patch-notes__release reveal" aria-labelledby="patchReleaseTitle">
-          <div class="patch-notes__body">
-            <h3 id="patchReleaseTitle">Changes</h3>
-            <h4 class="patch-notes__group">Mods Removed</h4>
-            <ul class="patch-notes__list">
-              <li>Nyf’s Spiders — removed for being incompatible with the latest Fabric version.</li>
-            </ul>
-            <h4 class="patch-notes__group">Other</h4>
+          <div class="release-ledger__group">
+            <h4><span aria-hidden="true">↗</span> Other</h4>
             <ul class="patch-notes__list">
               <li>Updated Distant Horizons to the latest version.</li>
               <li>Updated Enhanced Boss Bars, 3D Default, and FreshAnimations to the latest version.</li>
               <li>Updated default config keybindings.</li>
               <li>Updated several other mods to the latest version.</li>
             </ul>
-            <a class="text-link" href="https://modrinth.com/modpack/rpg-plus/versions" target="_blank" rel="noopener">
-              <img class="brand-icon brand-icon--modrinth" src="assets/modrinth.svg" width="22" height="22" alt="">
-              Browse releases on Modrinth <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg>
-            </a>
           </div>
         </article>
+        <footer class="release-ledger__footer">
+          <p>Before updating <span>Back up your world.</span></p>
+          <a class="text-link" href="https://modrinth.com/modpack/rpg-plus/versions" target="_blank" rel="noopener">All releases on Modrinth <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+        </footer>
       </div>
     </section>
 
-    <section class="faq section container" id="faq" aria-labelledby="faqTitle">
-      <div class="faq__heading reveal">
+    <section class="field-manual container" id="faq" aria-labelledby="faqTitle">
+      <header class="field-manual__header">
+        <p>RPG Plus <span>/ Player handbook</span></p>
         <h2 id="faqTitle">Guide &amp; FAQ</h2>
+        <span class="field-manual__folio" aria-hidden="true">01—07</span>
+      </header>
+      <div class="field-manual__guide" id="guide" aria-labelledby="guideTitle">
+        <div class="field-manual__book" aria-hidden="true"><svg class="icon"><use href="#icon-book"/></svg><span>FIELD<br>GUIDE</span><small>RPG PLUS</small></div>
+        <div class="field-manual__guide-copy"><h3 id="guideTitle">How to play</h3><p>Installation, survival, character progression, and settings.</p><a class="btn field-manual__read" href="guide.html">Open the guide <svg class="icon btn__arrow" aria-hidden="true"><use href="#icon-arrow"/></svg></a></div>
+        <a class="field-manual__community" href="https://discord.gg/dh7jVus9ZX" target="_blank" rel="noopener">Ask the community <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
       </div>
-      <div class="faq__intro reveal" id="guide" aria-labelledby="guideTitle">
-        <h3 id="guideTitle">How to play</h3>
-        <p>Installation, survival, character progression, and settings.</p>
-        <a class="btn btn--ghost faq__guide-button" href="guide.html"><svg class="icon" aria-hidden="true"><use href="#icon-book"/></svg> Read the guide <svg class="icon btn__arrow" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
-        <a class="text-link" href="https://discord.gg/dh7jVus9ZX" target="_blank" rel="noopener">Ask the community <svg class="icon" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
-      </div>
-      <div class="faq-list reveal" aria-labelledby="faqListTitle">
+      <div class="faq-list" aria-labelledby="faqListTitle">
         <h3 class="faq-list__title" id="faqListTitle">Frequently asked questions</h3>
         <div class="faq-item">
           <h3><button class="faq-item__q" id="faqQuestion1" type="button" aria-expanded="false" aria-controls="faqAnswer1"><span>How do I play with this modpack?</span><span class="faq-item__icon" aria-hidden="true"></span></button></h3>
@@ -295,20 +291,14 @@
       </div>
     </section>
 
-    <section class="discord-cta container reveal" aria-labelledby="communityTitle">
-      <svg class="icon discord-cta__rune" aria-hidden="true"><use href="#icon-rune"/></svg>
-      <h2 id="communityTitle">Download RPG Plus</h2>
-      <p>170+ mods, character progression, and new dungeons to explore. Install the pack through Modrinth and start your next world.</p>
-      <div class="discord-cta__actions">
-        <a class="btn btn--primary" href="https://modrinth.com/modpack/rpg-plus" target="_blank" rel="noopener"><img class="brand-icon brand-icon--modrinth" src="assets/modrinth.svg" width="22" height="22" alt=""> Download RPG Plus <svg class="icon btn__arrow" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+    <section class="launch-shelf" id="download" aria-labelledby="communityTitle">
+      <div class="launch-shelf__inner container">
+        <img class="launch-shelf__crest" src="Logo%20V3%20trans.png" width="68" height="79" alt="" loading="lazy">
+        <div class="launch-shelf__pack"><p>JAVA EDITION / FABRIC</p><h2 id="communityTitle">Play RPG Plus</h2><span>Minecraft 1.20.1 · 170+ mods</span></div>
+        <a class="btn btn--primary launch-shelf__download" href="https://modrinth.com/modpack/rpg-plus" target="_blank" rel="noopener"><img class="brand-icon brand-icon--modrinth" src="assets/modrinth.svg" width="24" height="24" alt=""> Download on Modrinth <svg class="icon btn__arrow" aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+        <div class="launch-shelf__bottom"><span>Install the pack with the Modrinth Launcher.</span><a id="donationButton" href="https://app.lava.top/spiffy?tabId=donate" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#icon-heart"/></svg> Support the pack</a></div>
       </div>
-      <p class="discord-cta__follow">Minecraft 1.20.1 · Fabric · Distant Horizons and compatible Iris shaders included.</p>
-      <div class="support">
-        <p>Support RPG Plus</p>
-        <div class="support__action">
-          <a class="btn btn--support" id="donationButton" href="https://app.lava.top/spiffy?tabId=donate" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#icon-heart"/></svg> Donate</a>
-        </div>
-      </div>
+    </section>
     </section>
   </main>
 
